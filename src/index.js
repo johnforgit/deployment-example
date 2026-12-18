@@ -11,11 +11,21 @@ function getConfettiColors() {
 
 btn.addEventListener('click', () => {
     import('canvas-confetti').then(({ default: confetti }) => {
+        // confetti({
+        //     origin: { y: 0.7 },
+        //     colors: getConfettiColors(),
+        //     spread: 100,
+        //     particleCount: 150
+        // });
         confetti({
-            origin: { y: 0.7 },
-            colors: getConfettiColors(),
-            spread: 100,
-            particleCount: 150
+            particleCount: 100,
+            startVelocity: 30,
+            spread: 360,
+            origin: {
+                x: Math.random(),
+                // since they fall down, start a bit higher than random
+                y: Math.random() - 0.2
+            }
         });
     });
 });
