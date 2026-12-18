@@ -1,17 +1,8 @@
 import './styles.css';
 
 const btn = document.querySelector("button#confetti");
-const COLORS = ["#FF6B6B", "#4ECDC4", "#45B7D1", "#FDCB6E", "#6C5CE7"];
-
-
 btn.addEventListener('click', () => {
     import('canvas-confetti').then(({ default: confetti }) => {
-        // confetti({
-        //     origin: { y: 0.7 },
-        //     colors: getConfettiColors(),
-        //     spread: 100,
-        //     particleCount: 150
-        // });
         confetti({
             particleCount: 100,
             startVelocity: 30,
